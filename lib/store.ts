@@ -18,7 +18,7 @@ type AgriState = {
 };
 
 export const useAgriStore = create<AgriState>((set) => ({
-  language: "English",
+  language: "en",
   activeFarmId: "farm-1",
   farms: [
     {
